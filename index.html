@@ -298,7 +298,8 @@ const PORTFOLIO_CHANGES = [
   {"date":"2026-02-14","type":"13F-HR","company":"All US Holdings","ticker":"Multiple","stake":"","details":"Q4 2025 quarterly holdings report — 9 holdings, $53.6B; added to MCO and SPGI","source":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/1647251/000164725126000002/xslForm13F_X02/Form13fInfoTable.xml"},
   {"date":"2026-05-09","type":"Investor Letter","company":"Microsoft / Alphabet","ticker":"MSFT / GOOG","stake":"MSFT → 1%, GOOG → 5%","details":"TCI slashed MSFT stake from ~10% to 1% of portfolio by end of March amid AI competition concerns; increased GOOG from ~3% to 5%","source":"FT / MarketScreener","url":"https://www.marketscreener.com/news/hedge-fund-tci-slashes-microsoft-stake-to-1-of-portfolio-ce7f5bdbdc8af224"},
   {"date":"2026-05-15","type":"13F-HR","company":"All US Holdings","ticker":"Multiple","stake":"","details":"Q1 2026 quarterly holdings report — MSFT cut −84% to 2.7M shares, new GOOG class C (2.5M shares), SPGI +19%, GOOGL +16.5%, Visa +9.9%, MCO +7.7%; total US portfolio $45.2B","source":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/1647251/000164725126000004"},
-  {"date":"2026-08-14","type":"13F-HR","company":"All US Holdings","ticker":"Multiple","stake":"","details":"Q2 2026 quarterly holdings report — MSFT fully EXITED (2.7M shares → 0); two new aggregates positions: Martin Marietta (1.32M shares, $758M) and Vulcan Materials (2.45M shares, $722M); GOOGL +12.3%, CNI −4.2%, CP −2.6%; total US portfolio $52.8B","source":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/1647251/000164725126000007"}
+  {"date":"2026-08-14","type":"13F-HR","company":"All US Holdings","ticker":"Multiple","stake":"","details":"Q2 2026 quarterly holdings report — MSFT fully EXITED (2.7M shares → 0); two new aggregates positions: Martin Marietta (1.32M shares, $758M) and Vulcan Materials (2.45M shares, $722M); GOOGL +12.3%, CNI −4.2%, CP −2.6%; total US portfolio $52.8B","source":"SEC EDGAR","url":"https://www.sec.gov/Archives/edgar/data/1647251/000164725126000007"},
+  {"date":"2026-07-01","type":"Spin-off","company":"S&P Global / Mobility Global","ticker":"SPGI / MBGL","stake":"","details":"S&P Global completed the separation of Mobility Global (NYSE: MBGL) — 1 MBGL share per SPGI share, record date 15 Jun 2026. TCI held 14,081,957 SPGI shares at 30 Jun, implying ~14.1M MBGL shares (~$279M at $19.82). Distributed 1 Jul, so absent from the Q2 13F (as-of 30 Jun); first verifiable in the Q3 13F ~Nov 2026 if still held. NOT included in holdings below.","source":"S&P Global / NYSE","url":"https://investor.spglobal.com/news-releases/news-details/2026/SP-GLOBAL-INC--COMPLETES-SEPARATION-OF-MOBILITY-GLOBAL-INC-/default.aspx"}
 ];
 
 const TCI_REPORTED = {
@@ -665,7 +666,8 @@ const EVENT_TO_PERIOD = [
   'Dec-25',  // 34 2026-02-14 13F Q4 2025
   'Mar-26',  // 35 2026-05-09 Investor Letter MSFT/GOOG
   'Mar-26',  // 36 2026-05-15 13F Q1 2026
-  'Jun-26'   // 37 2026-08-14 13F Q2 2026
+  'Jun-26',  // 37 2026-08-14 13F Q2 2026
+  '17-Aug-26'// 38 2026-07-01 SPGI/MBGL spin-off
 ];
 
 function getEventsByPeriod() {
