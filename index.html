@@ -338,7 +338,7 @@ const PRICES = {
   "Vulcan Materials": { ticker: "VMC", ccy: "USD", price: 278.15, source: "Bigdata.com / FMP — NYSE close" },
   "Safran":       { ticker: "SAF.PA",  ccy: "EUR", price: 361.10, source: "Bigdata.com / FMP — Euronext Paris (close backed out of 18-Aug intraday)" },
   "Airbus":       { ticker: "AIR.PA",  ccy: "EUR", price: 214.25, source: "Bigdata.com / FMP — Euronext Paris (close backed out of 18-Aug intraday)" },
-  "AENA":         { ticker: "AENA.MC", ccy: "EUR", price: 262.00, source: "Derived: €39.2–39.6bn mkt cap ÷ 150M shares — BME feed returns a 10× decimal error", est: true },
+  "AENA":         { ticker: "AENA.MC", ccy: "EUR", price: 26.70,  source: "BME Madrid, post 10-for-1 split of 19 Jun 2025 (1.499bn shares). Sources span €26.12–26.84 around this date", est: true },
   "Cellnex":      { ticker: "CLNX.MC", ccy: "EUR", price: 27.00,  source: "Bigdata.com / FMP — BME Madrid (close backed out of intraday; feed quality caveats)", est: true }
 };
 function fmtPrice(ccy, v) { return CCY_SYM[ccy] + v.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
